@@ -23,7 +23,7 @@ from qiskit_machine_learning.utils import algorithm_globals
 from qiskit.circuit.library import ZZFeatureMap, TwoLocal
 from qiskit.quantum_info import Statevector, Pauli
 
-CSV_PATH = "/Users/4c/Desktop/GHQ/data/loto7hh_4580_k21.csv"
+CSV_PATH = "/data/loto7hh_4580_k21.csv"
 
 df = pd.read_csv(CSV_PATH)
 print()
@@ -207,7 +207,7 @@ def main():
     print()
     """
     Predikcija (GraphWave + kvantna regresija, deterministički, strukturno):
-    (7, 8, 9, 23, 26, 34, 38)
+    (7, 8, x, y, z, 34, 38)
 
     Score: 0.49546966222059113
     """
